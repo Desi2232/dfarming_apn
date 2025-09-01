@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/mint_50">
+
+    <!-- Toolbar -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/topAppBar"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:background="@color/teal_700"
+        app:title="Profil"
+        app:titleTextColor="@android:color/white"
+        app:navigationIcon="@drawable/ic_arrow_back"/>
+
+    <!-- Konten tanpa scroll -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:layout_marginTop="52dp"
+        android:padding="16dp"
+        android:layout_gravity="top"
+        android:layout_marginBottom="72dp"> <!-- kasih ruang biar tidak ketiban bottom nav -->
+
+        <!-- Card Profil -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@android:color/white"
+            app:cardCornerRadius="24dp"
+            app:cardElevation="8dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <!-- Judul -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Informasi Profil KAP Speksi"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:gravity="center"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- NIK -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="NIK"
+                    android:textStyle="bold"
+                    android:textColor="@color/gray_700"/>
+                <TextView
+                    android:id="@+id/tvNik"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="11111"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- Nama -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Nama"
+                    android:textStyle="bold"
+                    android:textColor="@color/gray_700"/>
+                <TextView
+                    android:id="@+id/tvNama"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="USER1"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- Regional -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Regional"
+                    android:textStyle="bold"
+                    android:textColor="@color/gray_700"/>
+                <TextView
+                    android:id="@+id/tvRegional"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Regional I"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- Kebun/Unit -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Kebun/Unit"
+                    android:textStyle="bold"
+                    android:textColor="@color/gray_700"/>
+                <TextView
+                    android:id="@+id/tvKebun"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Kebun Contoh 1"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- Afdeling -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Afdeling"
+                    android:textStyle="bold"
+                    android:textColor="@color/gray_700"/>
+                <TextView
+                    android:id="@+id/tvAfdeling"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="AFD01"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- Blok -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Blok"
+                    android:textStyle="bold"
+                    android:textColor="@color/gray_700"/>
+                <TextView
+                    android:id="@+id/tvBlok"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="AFD01"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- Menu -->
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Menu"
+                    android:textStyle="bold"
+                    android:textColor="@color/gray_700"/>
+                <TextView
+                    android:id="@+id/tvMenu"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="KAP Speksi"
+                    android:textSize="16sp"
+                    android:layout_marginBottom="20dp"/>
+
+                <!-- Tombol Ganti Menu -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnGantiMenu"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="GANTI MENU"
+                    android:textAllCaps="true"
+                    android:textColor="@android:color/white"
+                    android:textStyle="bold"
+                    app:icon="@drawable/ic_menu"
+                    app:iconGravity="textStart"
+                    app:backgroundTint="@color/brand_primary"
+                    app:cornerRadius="28dp"
+                    android:layout_marginBottom="12dp"/>
+
+                <!-- Tombol Edit Profil -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnEditProfil"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="EDIT PROFIL"
+                    android:textAllCaps="true"
+                    android:textColor="@android:color/white"
+                    android:textStyle="bold"
+                    app:backgroundTint="@color/teal_700"
+                    app:cornerRadius="28dp"/>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+    </LinearLayout>
+
+    <!-- Bottom Navigation -->
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottomNav"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom"
+        app:menu="@menu/menu_bottom_nav"
+        android:background="@color/teal_700"
+        app:itemIconSize="32dp"
+        app:itemIconTint="@android:color/white"
+        app:itemTextColor="@android:color/white"
+        app:itemTextAppearanceActive="@style/BottomNavTextStyle"
+        app:itemTextAppearanceInactive="@style/BottomNavTextStyle"/>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">APN SMART</string>
+    <string name="brand_aghris">APN SMART</string>
+    <string name="login_subtitle">Silahkan masuk dengan user access\nAPN SMART</string>
+    <string name="hint_nik_sap">NIK APN SMART</string>
+    <string name="hint_password">Password</string>
+    <string name="btn_masuk">MASUK</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

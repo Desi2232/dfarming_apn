@@ -1,0 +1,22 @@
+<resources>
+    <!-- Background -->
+    <color name="mint_50">#E6F0EC</color> <!-- Latar belakang hijau muda -->
+
+    <!-- Warna netral -->
+    <color name="white">#FFFFFF</color>
+    <color name="neutral_900">#1F2937</color> <!-- Hitam keabu gelap -->
+    <color name="neutral_600">#6B7280</color> <!-- Abu teks sekunder -->
+    <color name="neutral_300">#D1D5DB</color> <!-- Garis/border -->
+
+    <!-- Warna brand / tombol -->
+    <color name="red_500">#E53935</color>   <!-- Merah tombol -->
+    <color name="brand_primary">#16A34A</color> <!-- Hijau brand -->
+
+    <color name="green_bg">#009688</color> <!-- Sesuaikan kode dengan warna asli -->\
+    <color name="neutral_200">#EEEEEE</color>
+
+    <color name="gray_700">#616161</color>
+    <color name="teal_700">#00796B</color>
+    <color name="black">#000000</color>
+    <color name="white_70">#B3FFFFFF</color>
+</resources>

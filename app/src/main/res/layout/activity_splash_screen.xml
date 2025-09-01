@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- Background gambar -->
+    <ImageView
+        android:id="@+id/bgImage"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:src="@drawable/bg"
+        android:scaleType="centerCrop"
+        android:adjustViewBounds="true"
+        android:contentDescription="Background sawit" />
+
+    <!-- Overlay agar teks lebih jelas -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="#80000000"
+        android:alpha="0.5"/> <!-- hitam transparan -->
+
+    <!-- Judul aplikasi -->
+    <TextView
+        android:id="@+id/tvDescription"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_above="@id/tvCopyright"
+        android:layout_marginBottom="4dp"
+        android:gravity="center"
+        android:text="Aplikasi Digital Farming Kepala Sawit"
+        android:textColor="@android:color/white"
+        android:textSize="14sp"
+        android:fontFamily="sans-serif" />
+
+    <!-- Copyright -->
+    <TextView
+        android:id="@+id/tvCopyright"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="8dp"
+        android:gravity="center"
+        android:text="© 2025 PT.AGRINAS PALMA NUSANTARA. All rights reserved."
+        android:textColor="@android:color/white"
+        android:textSize="12sp"
+        android:fontFamily="sans-serif" />
+
+</RelativeLayout>
